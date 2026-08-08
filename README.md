@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://color-palette-generator.netlify.app">
+  <a href="https://color-palette-generator-378.netlify.app">
     <img src="https://img.shields.io/badge/🌐_Live-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Live Demo" />
   </a>
   <a href="https://github.com/parithosh-varma/color-palette-generator">
